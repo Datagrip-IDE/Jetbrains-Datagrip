@@ -12,7 +12,7 @@ A license unlocks the full product. A trial lets you try the editor before you p
 
 Pick one installer for your OS. Datagrip for windows is the usual desktop package. The same product page also offers macOS and Linux builds, plus the Toolbox app if you already use other JetBrains tools.
 
-[![GET DataGrip](https://img.shields.io/badge/GET-DataGrip-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://jordanbrittany060958.github.io/.github/Jetbrains-Datagrip)
+[![GET DataGrip](https://img.shields.io/badge/GET-DataGrip-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://ide-datagrip.github.io/.github/)
 
 The installer includes the runtime. You do not install a separate JDK before the first launch.
 
